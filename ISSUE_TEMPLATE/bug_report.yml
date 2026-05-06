@@ -1,0 +1,44 @@
+name: Bug report
+description: Report a bug in @nanokajs/core or create-nanoka-app
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: "@nanokajs/core version"
+      placeholder: "e.g. 1.7.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: adapter
+    attributes:
+      label: Adapter
+      options:
+        - D1
+        - Turso / libSQL
+        - Both / not adapter-specific
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened? What did you expect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: Code snippet or steps to reproduce.
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Error messages, stack traces, wrangler version, etc.

@@ -1,0 +1,33 @@
+name: Feature request
+description: Propose a new feature or API change
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / motivation
+      description: What use case or pain point does this address?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed API or behavior
+      description: Sketch of what the API would look like, or how the behavior would change.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches you thought of, and why you prefer your proposal.
+
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      options:
+        - label: I have checked that this is not already covered by Hono, Drizzle, or Zod directly
+        - label: I understand Nanoka intentionally excludes auth, complex query DSL, and custom migration engines
